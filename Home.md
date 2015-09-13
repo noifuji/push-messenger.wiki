@@ -9,12 +9,12 @@
   * (以下繰り返し)  
 
 ###コレクション定義
-* ユーザコレクション : USERS  
+* ユーザコレクション : USERS
   * ユーザID : _id  
   * ユーザ名(ログインID) : user_name  
   * パスワード : password  
 
-* メッセージコレクション : MESSAGE_XXX (XXXの部分にハッシュ値が入る)  
+* メッセージコレクション : MESSAGE_XXX (XXXの部分にハッシュ値が入る)
   * 部屋ID : room_id (値はハッシュ値)
   * ユーザID: user_id (USERS._idと同値)  
   * メッセージ: message  
