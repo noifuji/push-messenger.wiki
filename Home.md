@@ -13,7 +13,7 @@
   * ユーザ名(ログインID) : user_name  
   * パスワード : password  
 
-* メッセージコレクション : MESSAGE_XXX (XXXの部分にハッシュ値が入る)
-  * 部屋ID : XXX  
+* 部屋コレクション : ROOM_XXX (XXXの部分にハッシュ値が入る)
+  * 部屋ID : room_id (値はハッシュ値)
   * ユーザID: user_id (USERS._idと同値)  
   * メッセージ: message  
