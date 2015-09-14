@@ -12,7 +12,8 @@
 * ユーザコレクション : USERS
   * ユーザID : _id  
   * ユーザ名(ログインID) : user_name  
-  * パスワード : password  
+  * パスワード : password 
+　* フレンドユーザーリスト : friends　←　これどう?
 
 * メッセージコレクション : MESSAGE_XXX (XXXの部分にハッシュ値が入る)
   * 部屋ID : room_id (値はハッシュ値)
